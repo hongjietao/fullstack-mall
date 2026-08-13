@@ -13,6 +13,9 @@ backend/.m2-repository/
 
 # macOS
 .DS_Store
+
+# direnv 本地缓存（.envrc 本身建议提交，缓存目录不提交）
+.direnv/
 .workflow/
 .trellis/
 .agents/
